@@ -1,10 +1,10 @@
 # CP2102N Configuration
 
-The CP2102N USB to UART device supports a number of configuration options. These configuration settings can be configured with the Silicon Labs ![Simplicity Studio](https://www.silabs.com/developers/simplicity-studio)
+The CP2102N USB to UART device supports a number of configuration options. These configuration settings can be configured with the Silicon Labs [Simplicity Studio](https://www.silabs.com/developers/simplicity-studio)
 
 ## Device Configuration
 
-![DeviceConfiguration](images/DeviceConfiguration.PNG)
+[DeviceConfiguration](images/DeviceConfiguration.PNG)
 
 The CP2102N Device Configuration allows a number of the USB device attributes to be set for example:
 
@@ -23,14 +23,14 @@ The CP2102N GPIO configuration allows the TX or RX Led indication to be enabled 
 
 Disabled GPIO TX and RX Led indication
 
-![Gpio Default](images/GPIO_DEFAULT.PNG)
+[Gpio Default](images/GPIO_DEFAULT.PNG)
 
 Enabled GPIO TX and RX Led indication
 
-![Gpio Led](images/GPIO_LED.PNG)
+[Gpio Led](images/GPIO_LED.PNG)
 
 ## Advanced Serial Configuration
 
 The CP2102N Advanced Serial Configuration allows the configuration of the UART options for example the allowed baud rates, data bits, stop bits, parity.
 
-![Advanced Serial Configuration](images/AdvancedSerialConfiguration.PNG)
+[Advanced Serial Configuration](images/AdvancedSerialConfiguration.PNG)
