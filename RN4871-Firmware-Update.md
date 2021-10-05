@@ -9,3 +9,5 @@
 * Select the firmware files
 ![Firmware](images/Firmware.PNG)
 * Disconnect
+
+![connect](images/Connection.PNG)
