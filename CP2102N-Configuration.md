@@ -2,7 +2,7 @@ The CP2102N USB to UART device supports a number of configuration options. These
 
 # Device Configuration
 
-[DeviceConfiguration](images/DeviceConfiguration.PNG)
+![DeviceConfiguration](images/DeviceConfiguration.PNG)
 
 The CP2102N Device Configuration allows a number of the USB device attributes to be set for example:
 
