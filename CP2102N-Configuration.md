@@ -15,7 +15,7 @@ The CP2102N Device Configuration allows a number of the USB device attributes to
 
 Note the Usb Ble Dongle hardware only supports a maximum of 300 mA through its on board fuse.
 
-# GPIO
+# GPIO Configuration
 
 The CP2102N GPIO configuration allows the TX or RX Led indication to be enabled or disabled.
 
