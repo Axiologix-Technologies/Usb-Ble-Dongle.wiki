@@ -21,14 +21,14 @@ The CP2102N GPIO configuration allows the TX or RX Led indication to be enabled 
 
 Disabled GPIO TX and RX Led indication
 
-[Gpio Default](images/GPIO_DEFAULT.PNG)
+![Gpio Default](images/GPIO_DEFAULT.PNG)
 
 Enabled GPIO TX and RX Led indication
 
-[Gpio Led](images/GPIO_LED.PNG)
+![Gpio Led](images/GPIO_LED.PNG)
 
 # Advanced Serial Configuration
 
 The CP2102N Advanced Serial Configuration allows the configuration of the UART options for example the allowed baud rates, data bits, stop bits, parity.
 
-[Advanced Serial Configuration](images/AdvancedSerialConfiguration.PNG)
+![Advanced Serial Configuration](images/AdvancedSerialConfiguration.PNG)
