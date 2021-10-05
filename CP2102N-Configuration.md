@@ -1,5 +1,3 @@
-# CP2102N Configuration
-
 The CP2102N USB to UART device supports a number of configuration options. These configuration settings can be configured with the Silicon Labs [Simplicity Studio](https://www.silabs.com/developers/simplicity-studio)
 
 ## Device Configuration
