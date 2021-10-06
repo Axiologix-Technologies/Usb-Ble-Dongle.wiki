@@ -13,9 +13,3 @@ Setting | Value
  Parity | None
  Stop Bits | 1
  Flow Control | Disabled
-
-# Coolterm
-
-Coolterm can be used to 
-# Check RN4871 Version
-
