@@ -16,5 +16,6 @@ Setting | Value
 
 # Coolterm
 
+Coolterm can be used to 
 # Check RN4871 Version
 
